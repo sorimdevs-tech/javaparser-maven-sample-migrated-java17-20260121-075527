@@ -1,4 +1,4 @@
-import com.github.javaparser.utils.CodeGenerationUtils;
+// Migrated to Java 17 by Java Migration Accelerator\nimport com.github.javaparser.utils.CodeGenerationUtils;
 import com.github.javaparser.utils.SourceRoot;
 
 public class Blabla {
